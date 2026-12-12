@@ -1,6 +1,6 @@
 // Entry program for the make.fun Boost X bounty (round opened 2026-12-11 20:00 UTC).
 // The scored entry is the four quote posts listed in POSTS.json; this
-// program simply copies that file into the output directory.
+// program simply copies that file into the output directory for scoring.
 
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
